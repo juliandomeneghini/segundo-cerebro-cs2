@@ -1,4 +1,4 @@
-# Segundo Cérebro com IA — Otimização e Performance no CS2
+# Segundo Cérebro — Otimização e Performance no CS2
 
 Desafio prático da DIO utilizando o **Gemini Notebook** (antigo NotebookLM) como base de conhecimento auditável sobre otimização de FPS, resolução, visibilidade e baixa latência no **Counter-Strike 2**.
 
